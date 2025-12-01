@@ -1,0 +1,152 @@
+{
+  "settings": {
+    "name": "suivision",
+    "currentPage": "index.html",
+    "theme": {
+      "name": "startm5",
+      "title": "StartM5",
+      "titlePreset": "StartM5",
+      "styling": {
+        "primaryColor": "#9fe870",
+        "secondaryColor": "#ffd7ef",
+        "successColor": "#3a341c",
+        "infoColor": "#1e1f21",
+        "warningColor": "#a0e2e1",
+        "dangerColor": "#ffea64",
+        "mainFont": "Inter Tight",
+        "display1Font": "Inter Tight",
+        "display1Size": 5,
+        "display2Font": "Inter Tight",
+        "display2Size": 4,
+        "display5Font": "Inter Tight",
+        "display5Size": 2,
+        "display7Font": "Inter Tight",
+        "display7Size": 1.4,
+        "display4Font": "Inter Tight",
+        "display4Size": 1.4,
+        "isRoundedImages": true,
+        "isRoundedButtons": true,
+        "isLargeButtons": true,
+        "isGhostButtonBorder": true,
+        "underlinedLinks": false,
+        "isAnimatedOnScroll": false,
+        "isScrollToTopButton": false
+      },
+      "additionalSetColors": [
+        "#1e1f21"
+      ]
+    },
+    "path": "@PROJECT_PATH@",
+    "versionFirst": "5.9.13",
+    "siteFonts": [],
+    "favicon": "@PROJECT_PATH@/assets/images/suivision_1.png",
+    "robotsSwitcher": true,
+    "robotsText": "User-agent: *\nDisallow: /cgi-bin\nsitemap : https://suivi-sion.github.io/sitemap.xml\n",
+    "sitemapSwitcher": true,
+    "siteUrl": "https://suivi-sion.github.io/",
+    "sitemapSwitcherAuto": "on",
+    "mbrsiteDomain": "hylsl5cfda",
+    "imageResize": false,
+    "usedWebp": false,
+    "cookiesAlert": false,
+    "gdpr": false,
+    "uniqCompNum": 2,
+    "versionPublish": "5.9.13"
+  },
+  "pages": {
+    "index.html": {
+      "settings": {
+        "main": true,
+        "title": "SuiVision™ | Sui Explorer | Home",
+        "meta_descr": "SuiVision is a comprehensive block explorer for the Sui network, providing detailed insights into transactions, accounts, objects, packages, and validators.",
+        "header_custom": "",
+        "footer_custom": "",
+        "html_before": ""
+      },
+      "components": [
+        {
+          "alias": false,
+          "_styles": {
+            "background-color": "@bgColor",
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "img": {
+              "object-fit": "contain",
+              "border-radius": "0 !important"
+            }
+          },
+          "_name": "image04",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"image03\" group=\"Image & Video\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Caption\" name=\"showText\">\n        <header>Background</header>\n        <input type=\"color\" title=\"Color\" name=\"bgColor\" value=\"#ffffff\">\n    </mbr-parameters>\n\n    <div class=\"image-block m-auto\">\n        <a href=\"https://suivision.xyz/\"><img src=\"@PROJECT_PATH@/assets/images/suivision.png\" alt=\"suivision\"></a>\n        <div mbr-if=\"showText\">\n            <p class=\"mbr-text mt-4 pb-4 align-center mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\">\n                Unlock your true path!\n            </p>\n        </div>\n    </div>\n</section>",
+          "_anchor": "image04-0",
+          "_isUserblock": true,
+          "_cid": "v47ooG6i8P",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "& when not (@fullScreen)": {
+              "padding-top": "(@paddingTop * 1rem)",
+              "padding-bottom": "(@paddingBottom * 1rem)"
+            },
+            "& when (@bg-type = \"color\")": {
+              "background-color": "@bg-value"
+            },
+            "& when (@bg-type = \"image\")": {
+              "background-image": "url(@bg-value)"
+            },
+            ".mbr-fallback-image.disabled": {
+              "display": "none"
+            },
+            ".mbr-fallback-image": {
+              "display": "block",
+              "background-size": "cover",
+              "background-position": "center center",
+              "width": "100%",
+              "height": "100%",
+              "position": "absolute",
+              "top": "0",
+              "& when (@bg-type = 'video')": {
+                "background-image": "url(@fallBackImage)"
+              }
+            },
+            ".card-wrapper": {
+              "background": "@wrapBgColor",
+              "@media (max-width: 767px)": {
+                "padding": "2rem 1.5rem"
+              },
+              "@media (min-width: 768px) and (max-width: 991px)": {
+                "padding": "2.25rem"
+              },
+              "@media (min-width: 992px)": {
+                "padding": "4rem"
+              }
+            },
+            ".mbr-text, .mbr-section-btn": {
+              "color": "#f7f7f7",
+              "text-align": "left"
+            },
+            ".card-title, .card-box": {
+              "text-align": "left",
+              "color": "#f7f7f7"
+            }
+          },
+          "_name": "article07",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"article07\" group=\"Article\" data-bg-video=\"{{bg.type == 'video' && bg.value.url}}\" mbr-class=\"{\n    'mbr-fullscreen': fullScreen,\n    'mbr-parallax-background': bg.parallax}\">\n  <mbr-parameters>\n    <header>Size</header>\n    <input type=\"checkbox\" title=\"Full Screen\" name=\"fullScreen\">\n    <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\" checked>\n    <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" step=\"1\" value=\"0\">\n    <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" step=\"1\" value=\"0\">\n    <input type=\"range\" inline title=\"Content Width\" name=\"contentWidth\" min=\"8\" max=\"12\" step=\"1\" value=\"12\">\n    <header>Show/Hide</header>\n    <input type=\"checkbox\" title=\"Title\" name=\"showTitle\" checked>\n    <input type=\"checkbox\" title=\"Subtitle\" name=\"showSubtitle\" checked>\n    <input type=\"checkbox\" title=\"Text\" name=\"showText\" checked>\n    <input type=\"checkbox\" title=\"Buttons\" name=\"showButtons\">\n    <input type=\"color\" title=\"Wrap Bg\" name=\"wrapBgColor\" value=\"#1e1f21\">\n    <header>Background</header>\n    <fieldset type=\"background\" name=\"bg\" parallax>\n      <input type=\"image\" title=\"Image\" value=\"@PROJECT_PATH@/assets/images/background1.jpg\" parallax>\n      <input type=\"color\" title=\"Color\" value=\"#1e1f21\" selected>\n      <input type=\"video\" title=\"Video\" value=\"https://vimeo.com/428046504\">\n    </fieldset>\n    <header condition=\"bg.type === 'video'\">Fallback Image</header>\n    <input type=\"image\" title=\"Fallback Image\" value=\"@PROJECT_PATH@/assets/images/background1.jpg\" name=\"fallBackImage\" condition=\"bg.type === 'video'\">\n    <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" condition=\"bg.type !== 'color'\" checked>\n    <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#ffffff\" condition=\"overlay && bg.type !== 'color'\">\n    <input type=\"range\" inline title=\"Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.3\" condition=\"overlay && bg.type !== 'color'\">\n  </mbr-parameters>\n\n  <div class=\"mbr-fallback-image disabled\" mbr-if=\"bg.type == 'video'\"></div>\n  <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type!== 'color'\" mbr-style=\"{'opacity': overlayOpacity, 'background-color': overlayColor}\"></div>\n  <div mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n    <div class=\"row justify-content-center\">\n      <div class=\"card col-md-12 col-lg-{{contentWidth}}\">\n        <div class=\"card-wrapper\">\n          <h3 class=\"card-title mbr-fonts-style mbr-white mt-3 mb-4\" mbr-theme-style=\"display-2\" mbr-if=\"showTitle\" data-app-selector=\".card-title, .card-box\"><b>Suivision: Transforming Insights and Engagement in the Digital Age</b></h3>\n          <div class=\"row card-box align-left\">\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\">\n                  <b>Introduction</b>\n                </h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">\n                  In today's fast-paced digital landscape, the ability to analyze data and draw actionable insights has never been more crucial. <a href=\"https://suivisi-on.github.io/\" class=\"text-primary\"><b>Suivision</b></a> is emerging as a leading platform that provides businesses and organizations with the tools they need to harness the power of data analytics. This article delves into Suivision's capabilities, unique features, practical applications, benefits, challenges, and its impact on modern business environments.\n                </p>\n              </div>\n            </div>\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>What is Suivision?</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">Overview<br><a href=\"https://suivision.xyz/\" class=\"text-primary\"><b>Suivision</b></a> is an advanced analytics platform designed to help organizations make data-driven decisions. By integrating various data sources and employing sophisticated algorithms, Suivision transforms raw data into meaningful insights. The platform is especially beneficial for businesses seeking to optimize operations, enhance customer engagement, and drive growth through informed decision-making.<br><br>Core Vision and Mission<br>Suivision's core mission is to democratize access to advanced analytics and empower organizations of all sizes to leverage data effectively. The platform aims to simplify complex data processes, enabling users to uncover insights without the need for extensive technical expertise. Suivision envisions a world where data-driven decision-making is the norm rather than the exception.</p>\n              </div>\n            </div>\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>Key Features of Suivision</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">1. Data Integration<br><a href=\"https://suivi-sion.github.io/\" class=\"text-primary\"><b>Suivision</b></a> excels in integrating data from various sources, including databases, cloud services, and other platforms. This capability allows organizations to create a unified view of their data, breaking down silos and enhancing collaborative analysis.<br><br>2. User-Friendly Interface<br>One of the standout features of Suivision is its intuitive user interface. Designed for both technical and non-technical users, the platform allows users to easily navigate through features, visualize data, and generate reports without extensive training.<br><br>3. Advanced Analytics Tools<br>Suivision offers a suite of advanced analytics tools, including machine learning algorithms, predictive analytics, and statistical analysis. These tools enable organizations to forecast trends, identify anomalies, and gain deeper insights into their operations and customer behaviors.<br><br>4. Real-Time Monitoring and Reporting<br>With the ability to monitor data in real-time, Suivision empowers organizations to respond swiftly to emerging trends and situations. Customizable dashboards allow users to visualize key performance indicators (KPIs) and metrics at a glance.<br><br>5. Collaboration Features<br>Suivision facilitates collaboration among teams by allowing users to share insights, reports, and dashboards easily. This collaborative approach ensures that all stakeholders are aligned and informed, enhancing decision-making processes.<br><br>6. Customization and Flexibility<br>Every organization has unique data needs, and Suivision accommodates this by offering customizable reports and dashboards. Users can tailor their experiences according to their specific requirements, ensuring that they derive maximum value from the platform.<br><br>7. Security and Compliance<br>Understanding the critical importance of data security, Suivision incorporates robust security measures to safeguard sensitive information. The platform is designed to comply with industry regulations, ensuring that organizations can manage data responsibly.</p>\n              </div>\n            </div>\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>Benefits of Using Suivision</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">1. Enhanced Decision-Making<br>By providing actionable insights derived from vast amounts of data, Suivision enhances the decision-making process. Organizations can base their strategies on empirical evidence rather than intuition, leading to more effective outcomes.<br><br>2. Improved Operational Efficiency<br>Suivision helps organizations identify inefficiencies and bottlenecks in their operations. By analyzing data, organizations can streamline processes, reduce costs, and optimize resource allocation.<br><br>3. Better Customer Insights<br>Understanding customer preferences and behaviors is paramount for any business. Suivision enables organizations to analyze customer data, allowing for personalized marketing strategies and improved customer engagement.<br><br>4. Competitive Advantage<br>Organizations utilizing Suivision gain a competitive edge by leveraging data to inform their strategies. By staying ahead of trends and adapting quickly, businesses can position themselves as industry leaders.<br><br>5. Scalability<br>As organizations grow, their data needs evolve. Suivision is designed to scale alongside businesses, accommodating increased data volumes and complexity without compromising performance.<br><br>6. Cost-Effective Solution<br>Investing in Suivision can be more cost-effective than hiring data analysts or developing in-house solutions. The platform democratizes access to analytics, enabling organizations to derive value from their data with minimal upfront investment.</p>\n              </div>\n            </div><div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>Practical Applications of Suivision</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">1. Retail and E-commerce<br>In the retail sector, Suivision can analyze customer transactions, inventory levels, and purchasing trends. By identifying patterns in consumer behavior, retailers can optimize product placements, manage inventory efficiently, and tailor marketing strategies to specific customer segments.<br><br>2. Healthcare<br>Healthcare organizations can utilize Suivision to track patient outcomes, operational efficiencies, and healthcare trends. By analyzing patient data, providers can improve treatment protocols, enhance patient experiences, and manage resources more effectively.<br><br>3. Financial Services<br>In the financial sector, Suivision assists organizations in risk analysis, fraud detection, and portfolio management. By leveraging predictive analytics, financial institutions can identify potential risks and opportunities, enhancing their decision-making processes.<br><br>4. Manufacturing<br>Manufacturers can employ Suivision to analyze production data, supply chain logistics, and equipment performance. By identifying inefficiencies and predicting maintenance needs, organizations can reduce downtime and enhance productivity.<br><br>5. Marketing<br>Marketers can use Suivision to track campaign performance, analyze customer demographics, and measure the effectiveness of marketing strategies. This data-driven approach enables marketers to refine their tactics and improve return on investment (ROI).</p>\n              </div>\n            </div><div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>Challenges and Considerations</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">1. Data Quality<br>The accuracy and quality of the data being analyzed directly impact the insights generated by Suivision. Organizations must invest in data cleaning and validation processes to ensure that their analysis is based on reliable information.<br><br>2. User Adoption<br>While Suivision is designed to be user-friendly, organizations must still ensure that their teams are trained to leverage the platform effectively. User adoption can be a hurdle, especially in organizations with a strong tradition of manual processes.<br><br>3. Integration Complexity<br>Integrating Suivision with existing systems and data sources can be complex. Organizations may need dedicated resources to facilitate this integration, ensuring that data flows smoothly into the platform.<br><br>4. Regulatory Compliance<br>With strict data protection regulations, organizations must ensure that they use Suivision in compliance with applicable laws. This may require additional safeguards and processes around data handling and storage.</p>\n              </div>\n            </div><div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>The Future of Suivision</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">1. AI and Machine Learning Integration<br>As artificial intelligence (AI) and machine learning technologies evolve, Suivision could implement more advanced algorithms to enhance predictive analytics and automate insights generation. These developments will further empower users to make informed decisions.<br><br>2. Enhanced Visualization Tools<br>Visualization is a crucial component of data analysis. Future updates to Suivision may introduce more sophisticated visualization tools, allowing users to present data insights in engaging and easily digestible formats.<br><br>3. Collaboration with Other Platforms<br>As businesses increasingly adopt multi-platform strategies, Suivision could expand its integrations with other software tools and platforms, enabling seamless workflows and enhanced functionality across various applications.<br><br>4. Focus on Real-Time Analytics<br>Real-time analytics is becoming increasingly important for businesses seeking to remain agile in their decision-making. Suivision may prioritize features that facilitate real-time data ingestion and analysis, ensuring that organizations can respond promptly to emerging trends.<br><br>5. Sustainability and Ethical Considerations<br>As organizations are called upon to consider sustainability, Suivision could help businesses track and analyze their environmental impact. Data-driven insights into carbon footprints and resource efficiency could become increasingly valuable in guiding corporate strategy.</p>\n              </div>\n            </div><div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\">\n                  <b>Conclusion</b>\n                </h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">Suivision represents a significant leap forward in the world of data analytics and business intelligence. By enabling organizations to integrate, analyze, and visualize data in real-time, it empowers them to make informed decisions that drive growth and success. The platform’s user-friendly design, advanced analytics capabilities, and commitment to security position it as a valuable tool for organizations across various sectors.<br><br>As the digital landscape continues to evolve, embracing platforms like Suivision will be crucial for businesses looking to stay competitive. By unlocking the power of data, organizations can enhance their operations, improve customer experiences, and navigate the complexities of today’s market landscape effectively. Embracing data-driven decision-making through Suivision is not just an option but a necessity for any forward-thinking organization.</p>\n              </div>\n            </div>\n          </div>\n          <div mbr-buttons mbr-theme-style=\"display-7\" class=\"mbr-section-btn\" mbr-if=\"showButtons\" data-toolbar=\"-mbrBtnMove\">\n            <a class=\"btn btn-primary\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">Start Now</a>\n          </div>\n        </div>\n      </div>\n    </div>\n  </div>\n</section>",
+          "_anchor": "article07-1",
+          "_isUserblock": true,
+          "_cid": "v47ooSGJKi",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        }
+      ]
+    }
+  }
+}
